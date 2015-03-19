@@ -5,7 +5,7 @@ git clone git@github.com:SidneyBovet/smargn.git
 You can find it there: https://www.jetbrains.com/idea/download/  
 
 ### 3. Install Scala, SBT  and Save Actions plugins for IntelliJ
-Start IntelliJ (don't import the project yet). Go to File -> Settings and then click on Plugins in the new window. Click on "Browse repositories..." and install Scala, SBT and Save Actions plugins.
+Start IntelliJ (don't import the project yet). Go to File -> Settings (for OSX: IntelliJ IDEA -> Preferences) and then click on Plugins in the new window. Click on "Browse repositories..." and install Scala, SBT and Save Actions plugins.
 
 ### 4. Import the project
 Restart IntelliJ. Now you can import the project as an SBT project.
