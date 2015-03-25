@@ -18,3 +18,4 @@ Go to File -> Settings (for OSX: IntelliJ IDEA -> Preferences) and in the new wi
 
 ### Troubleshoot:
 - If you have an error that looks like "InitializerSomethingSomethingError", then run the command "activator clean run".
+- If you want to install a plugin after IntelliJ's installation, then go to File-> Settings -> Browse repositories -> look up for Save Actions -> Install Plugin -> Restart IntelliJ
