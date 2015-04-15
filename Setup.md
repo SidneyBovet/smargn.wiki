@@ -11,7 +11,7 @@ Start IntelliJ (don't import the project yet). Go to File -> Settings (for OSX: 
 Restart IntelliJ. Now you can import the project as an SBT project.
 
 ### 5. Import the codestyle formatter rules
-Go to File -> Import Settings and select codestyle_formatter.jar. Click Ok twice, IntelliJ will restart. Once it has restarted, go to File -> Settings (for OSX: IntelliJ IDEA -> Preferences), then Editor -> Code style -> Scala. Click on "Manage...", select ScalaCodeStyle and click on "Copy to Project", then click Yes.
+Go to File -> Import Settings and select codestyle_formatter.jar. Click Ok twice, IntelliJ will restart. Once it has restarted, go to File -> Settings (for OSX: IntelliJ IDEA -> Preferences), then Editor -> Code style -> Scala. Next to "Manage" select "ScalaCodeStyle". Apply the changes before going to next step.
 
 ### 6. Check that Save Actions plugin is correctly setup
 Go to File -> Settings (for OSX: IntelliJ IDEA -> Preferences) and in the new window Other Settings -> Save Actions. If it is activated you don-t have to do anything else, otherwise activate the plugin and check the box "Reformat code" (and only this one, organize import seems to be a bit buggy somehow and rearrange code triggers and exception and doesn't format nor save). Now whenever you save the files will be formatted.
